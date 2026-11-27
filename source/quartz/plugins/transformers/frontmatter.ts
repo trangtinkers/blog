@@ -57,8 +57,15 @@ export const FrontMatter: QuartzTransformerPlugin<Partial<Options>> = (userOpts)
               },
             })
 
-            if (data.title != null && data.title.toString() !== "") {
+            const isQuotation =
+              typeof data.type === "string" && data.type.trim().toLowerCase() === "quotation"
+            const quoteSource = typeof data.source === "string" ? data.source.trim() : ""
+
+            if (data.title != null && data.title.toString().trim() !== "") {
               data.title = data.title.toString()
+            } else if (isQuotation && quoteSource) {
+              // Mirrors Simon Willison's quotation.html: {% block title %}A quote from {{ source }}
+              data.title = `A quote from ${quoteSource}`
             } else {
               data.title = file.stem ?? i18n(cfg.configuration.locale).propertyDefaults.title
             }
