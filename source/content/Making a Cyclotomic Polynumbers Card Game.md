@@ -1,6 +1,8 @@
 ---
 created: 2026-11-27
 published: 2026-11-27
+tags:
+  - projects
 ---
 What if I created a [[Cyclotomic polynumbers]] card game?
 
