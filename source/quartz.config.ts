@@ -11,7 +11,7 @@ const config: QuartzConfig = {
     pageTitle: "🪴 Trang's Notebook",
     pageTitleSuffix: "",
     enableSPA: true,
-    enablePopovers: true,
+    enablePopovers: false,
     analytics: {
       provider: "plausible",
     },
