@@ -20,8 +20,23 @@
               "icon": "lucide-file",
               "title": "Ivy Reese on Dynamicland"
             }
+          },
+          {
+            "id": "ae5ce3e92b9dcc98",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Clippings/Authoring.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Authoring"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -177,12 +192,14 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "ea8501a201e32860",
+  "active": "ae5ce3e92b9dcc98",
   "lastOpenFiles": [
+    "file:/Users/trangla/Music/Podcasts/Exploring Dynamicland - Omar Rizwan.md",
+    "Clippings/Authoring.md",
+    "Clippings/Ivy Reese on Dynamicland.md",
     "Making a Cyclotomic Polynumbers Card Game.md",
     "Cyclotomic polynumbers.md",
     "Folk Computer.md",
-    "Clippings/Ivy Reese on Dynamicland.md",
     "Watching George Hotz Streams for the technical details.md",
     "George Hotz.md",
     "What keeps me engaged playing chess?.md",
@@ -209,8 +226,6 @@
     "Clippings/Unconfirmed 582002.crdownload",
     "Clippings/\"I can tell for myself\".md",
     "Daily Notes/2025-02-10.md",
-    "Daily Notes/2025-02-09.md",
-    "Daily Notes/2025-02-16.md",
     "Daily Notes",
     "Clippings/Thread by @QiaochuYuan crying.md~",
     "Clippings/Thread by @QiaochuYuan shadow work.md~",
