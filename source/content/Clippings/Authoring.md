@@ -13,7 +13,11 @@ tags:
 
 ### by Alan Kay
 
-![](https://web.archive.org/web/20180908221714im_/http://squeakland.org/content/articles/thumb/squeaker28.jpg) Take some pulverized plant pulp, stir in water, lift out a thin layer with a screen, press and dry, and we have just made paper! A split reed and lampblack in water and tree gum gives us pen and ink. With these we can write "The unexamined life is not worth living", "To be or not to be, that is the question", "E = mc2", make a beautiful drawing, compose a fugue, and send them around the world without having to travel with them and long after we have passed away. Perhaps even more wonderful: every child can immediately start to express and augment their fresh new thoughts with pen and paper.  
+> the advent of WWW browsers for the Internet disastrously turned users into simple consumers, because the browsers do not permit any kind of balanced authoring for Internet content. That this was allowed to happen is almost beyond belief and has been a terrible setback.
+
+![](https://web.archive.org/web/20180908221714im_/http://squeakland.org/content/articles/thumb/squeaker28.jpg) 
+
+Take some pulverized plant pulp, stir in water, lift out a thin layer with a screen, press and dry, and we have just made paper! A split reed and lampblack in water and tree gum gives us pen and ink. With these we can write "The unexamined life is not worth living", "To be or not to be, that is the question", "E = mc2", make a beautiful drawing, compose a fugue, and send them around the world without having to travel with them and long after we have passed away. Perhaps even more wonderful: every child can immediately start to express and augment their fresh new thoughts with pen and paper.  
   
 This is a very powerful idea!  
   
