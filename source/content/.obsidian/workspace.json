@@ -95,8 +95,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 266.5124969482422,
-    "collapsed": true
+    "width": 266.5124969482422
   },
   "right": {
     "id": "ba1ec06a672fb227",
@@ -193,7 +192,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "ae5ce3e92b9dcc98",
+  "active": "b77831b90dd9f87b",
   "lastOpenFiles": [
     "Charismatic Demo.md",
     "What keeps me engaged playing chess?.md",
