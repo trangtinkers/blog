@@ -1,5 +1,7 @@
-# Why is conversation so easy? 
-
+---
+tags:
+  - refs
+---
 Simon Garrod ${ }^{1}$ and Martin J. Pickering ${ }^{2}$<br>${ }^{1}$ University of Glasgow, Department of Psychology, Glasgow, UK, G12 8QT<br>${ }^{2}$ University of Edinburgh, Department of Psychology, Edinburgh, UK, EH8 9JZ
 
 
