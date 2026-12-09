@@ -2,7 +2,7 @@
 created: 2026-12-09
 ---
 
-I prefer the term [[charismatic demo]] over prototype. A charismatic demo draws you in. It invites curiosity. It surprises you.
+I prefer the term charismatic demo over prototype. A charismatic demo draws you in. It invites curiosity. It surprises you.
 
 > kinda related to my theme about charismatic software where some specific concrete interaction or idea just really catches people's attention and sticks in their head and becomes this anchor that they think back to [🐦](https://x.com/rsnous/status/1507557736371961859) by Omar Rizwan on [[March 26th, 2022]]
 	
