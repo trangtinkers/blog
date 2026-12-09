@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Clippings/Authoring.md",
+                "file": "Charismatic Demo.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Authoring"
+              "title": "Charismatic Demo"
             }
           }
         ],
@@ -95,7 +95,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 266.5124969482422
+    "width": 266.5124969482422,
+    "collapsed": true
   },
   "right": {
     "id": "ba1ec06a672fb227",
@@ -194,15 +195,16 @@
   },
   "active": "ae5ce3e92b9dcc98",
   "lastOpenFiles": [
-    "file:/Users/trangla/Music/Podcasts/Exploring Dynamicland - Omar Rizwan.md",
+    "What keeps me engaged playing chess?.md",
+    "Charismatic Demo.md",
     "Clippings/Authoring.md",
+    "file:/Users/trangla/Music/Podcasts/Exploring Dynamicland - Omar Rizwan.md",
     "Clippings/Ivy Reese on Dynamicland.md",
     "Making a Cyclotomic Polynumbers Card Game.md",
     "Cyclotomic polynumbers.md",
     "Folk Computer.md",
     "Watching George Hotz Streams for the technical details.md",
     "George Hotz.md",
-    "What keeps me engaged playing chess?.md",
     "Data-Frame theory.md",
     "Transcripts/Richard Bartlett - Occupy Wall Street as Bootstrapping Collective Intelligence.md",
     "Mechanistic Interpretability.md",
@@ -225,7 +227,6 @@
     "Daily template.md",
     "Clippings/Unconfirmed 582002.crdownload",
     "Clippings/\"I can tell for myself\".md",
-    "Daily Notes/2025-02-10.md",
     "Daily Notes",
     "Clippings/Thread by @QiaochuYuan crying.md~",
     "Clippings/Thread by @QiaochuYuan shadow work.md~",
