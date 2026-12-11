@@ -1,12 +1,13 @@
 ---
-title: "Yochai Benkler - Sketches of a political theory for an age of deep uncertainty and persistent imperfection"
-source: "https://www.youtube.com/watch?v=6Wn4Sf6EpP0&t=597s"
+title: Yochai Benkler - Sketches of a political theory for an age of deep uncertainty and persistent imperfection
+source: https://www.youtube.com/watch?v=6Wn4Sf6EpP0&t=597s
 author:
 published: 2014-09-15
 created: 2026-09-04
-description: "Information Influx public opening:- Welcome Louise Gunning-Schepers (University of Amsterdam), Edgar du Perron (University of Amsterdam) and Bernt Hugenholtz..."
+description: Information Influx public opening:- Welcome Louise Gunning-Schepers (University of Amsterdam), Edgar du Perron (University of Amsterdam) and Bernt Hugenholtz...
 tags:
-  - "clippings"
+  - clippings
+  - "#differently-free"
 ---
 ![](https://www.youtube.com/watch?v=6Wn4Sf6EpP0)
 
